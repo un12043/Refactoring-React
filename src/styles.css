@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+}
+
+.container {
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.7); 
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.user {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.user:last-child {
+  border-bottom: none;
+}
